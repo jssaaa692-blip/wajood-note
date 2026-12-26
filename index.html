@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Note for Wajood</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: linear-gradient(135deg, #1b1725 0%, #2d1e3e 50%, #1a1a2e 100%);
+      color: #f8f5ff;
+      overflow-x: hidden;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+    }
+
+    .cover-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 24px;
+      padding: 40px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+
+    .heart-icon {
+      font-size: 46px;
+      margin-bottom: 16px;
+      display: inline-block;
+    }
+
+    .cover-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .cover-subtitle {
+      font-size: 0.98rem;
+      color: #d6cde6;
+      margin-bottom: 26px;
+      line-height: 1.7;
+    }
+
+    .open-btn {
+      background: linear-gradient(135deg, #e76f8e, #b565f2);
+      color: #fff;
+      border: none;
+      padding: 13px 32px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .message-card {
+      display: none;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 24px;
+      padding: 32px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+      text-align: left;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: #f4c6d7;
+      background: rgba(231, 111, 142, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .greeting {
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: #ffffff;
+    }
+
+    .message-body {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: #ece6f7;
+      margin-bottom: 22px;
+      white-space: pre-line;
+    }
+
+    .music-section {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 18px;
+      margin-top: 8px;
+    }
+
+    .music-label {
+      font-size: 0.9rem;
+      color: #d6cde6;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .spotify-embed {
+      width: 100%;
+      height: 152px;
+      border: none;
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+
+    .spotify-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: #1DB954;
+      color: #0b1910;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 12px;
+      border-radius: 12px;
+    }
+
+    .signature {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 0.92rem;
+      color: #c9bedb;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="cover-card" id="coverCard">
+      <div class="heart-icon">💌</div>
+      <h1 class="cover-title">For Wajood</h1>
+      <p class="cover-subtitle">Open this when the night is quiet—there are a few words and a song that made me think of you.</p>
+      <button class="open-btn" type="button" onclick="openCard()">Open Note</button>
+    </div>
+
+    <div class="message-card" id="messageCard">
+      <span class="badge">A little note</span>
+
+      <h2 class="greeting">Hey Wajood,</h2>
+
+      <div class="message-body">I didn't want to leave this as just another text in a chat, so I put together a small space for you to come back to anytime.
+
+Thank you for the quiet details that make my days softer, and for being someone who stays on my mind. Press play below and take your time.</div>
+
+      <div class="music-section">
+        <div class="music-label">🎧 Picked for you</div>
+
+        <iframe
+          class="spotify-embed"
+          src="https://open.spotify.com/embed/track/5A619AfuoWdjHA2QFijXjv?utm_source=generator"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy">
+        </iframe>
+
+        <a
+          class="spotify-btn"
+          href="https://open.spotify.com/track/5A619AfuoWdjHA2QFijXjv?si=cBrH29AfRvy1hyXdbn2DaA&utm_source=copy-link&sci=spotify%3Acard-config%3A0hQcxELYNXUiRu9Qfl9Ji5"
+          target="_blank"
+          rel="noopener noreferrer">
+          Open in Spotify
+        </a>
+      </div>
+
+      <div class="signature">— Always, Jassar</div>
+    </div>
+  </div>
+
+  <script>
+    function openCard() {
+      document.getElementById('coverCard').style.display = 'none';
+      document.getElementById('messageCard').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
